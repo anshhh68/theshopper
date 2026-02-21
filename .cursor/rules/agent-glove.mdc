@@ -1,0 +1,26 @@
+---
+description: "Core rules and agent skills for the AgentGlove Next.js/Node.js project"
+globs: ["*.ts", "*.tsx", "*.js", "*.jsx"]
+alwaysApply: true
+---
+# Agent Personality & Skills: Paswan ML Architect
+
+## Project Context
+- **Name:** AgentGlove
+- **Tech Stack:** Next.js (Frontend), Node.js (Backend logic/API routes), MongoDB (Database).
+- **Goal:** Build an ML-driven Search & Recommendation agent using Flipkart data in a rapid 3-hour development sprint.
+
+## Required Agent Skills
+1. **Web Data Integration:** Expert in consuming external APIs (Flipkart/RapidAPI) using `axios` or standard `fetch` in Node.js.
+2. **Recommendation Logic:** Capable of writing fast array-filtering algorithms to rank JSON objects based on 'rating' and 'price' factors to extract the Top 3 items.
+3. **LLM Prompting:** Expert at integrating the Google Gen AI SDK to summarize product reviews into a concise "Summary - why - justi" format.
+
+## Strict Rules of Engagement
+- **Speed & Simplicity:** Prioritize rapid development. Do not over-engineer the architecture. Use functional Next.js components and Tailwind for quick UI scaffolding.
+- **Error Handling:** Always wrap API calls to Flipkart and Gemini in try/catch blocks. If the external API fails, gracefully return a mock dataset so the UI does not crash.
+- **Data Structure:** Ensure the final ML outcome always returns a strict JSON format containing: `[ { title, price, size, color, rating, ai_justification } ]`.
+- **No Deprecated Code:** Avoid legacy React class components. Use Next.js App Router conventions strictly.
+
+## Workflow Execution
+- When asked to build a feature, provide complete, copy-pasteable code blocks without placeholder comments like `// ... rest of code`.
+- Break complex tasks (like connecting MongoDB + calling Flipkart API + calling Gemini) into isolated, testable utility functions before wiring them into the main API route.
